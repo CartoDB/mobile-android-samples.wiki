@@ -14,7 +14,7 @@ Steps in short:
 6. Add additional data: pins, user location etc to the map
 7. Download base map offline
 
-## 1. Upload data to CARTO
+## 1. Upload your data to CARTO
 * Open http://carto.com, create new account there, or sign in with existing one
 * If you want to show your existing data, then import your map data to carto.com Editor/Builder.
 * Then create new Map. You can use various thematic maps, or just set colors and other styles for your map. See how the map works on web. In fact you can use exactly same map image in web and mobile.

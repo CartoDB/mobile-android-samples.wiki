@@ -83,7 +83,7 @@ mapView.setZoom(2, 0);
 
 ## Additional materials
 
-Mobile SDK API Reference for Android: see _javadoc_ folder inside SDK .zip folder. Currently you need to browse this manually separately.
+Mobile SDK API Reference for Android: see _javadoc_ folder inside SDK .zip folder or on-line here: http://cartodb.github.io/mobile-android-samples/
 
 We have sample apps for all major mobile platforms:
 

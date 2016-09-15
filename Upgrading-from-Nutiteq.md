@@ -19,6 +19,8 @@ Non-trivial changes:
 
 * CARTO Mobile SDK uses exceptions where appropriate (and often Java checked exceptions), while Nutiteq SDK only logged in case of errors and did not notify the application about errors. For example, when instantiating _CartoPackageManager_, _IOExceptions_ may be thrown if SDK fails to create or open the specified package database folder.
 
+* Vector element metadata can hold any structured type in CARTO Mobile SDK and is not limited to strings, as in Nutiteq SDK. _com.carto.core.Variant_ class is used to hold the meta data that can be read from JSON or serialized into JSON.
+
 * Creating _MBVectorTileDecoder_ requires few additional steps:
 
 ```

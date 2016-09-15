@@ -17,7 +17,7 @@ This is a basic guide how to get started with CARTO Mobile SDK for Android.
 
 Download SDK from [sdk4-android-snapshot-latest.zip](https://nutifront.s3.amazonaws.com/sdk_snapshots/sdk4-android-snapshot-latest.zip)
 
-Currently the simplest way would be to create **libs/** folder, and copy **carto-mobile-sdk.aar** over there. Then make sure in _build.gradle_ that this file has following added:
+Currently the simplest way would be to create **libs/** folder, and copy **carto-mobile-sdk-snapshot.aar** over there. Then make sure in _build.gradle_ that this file has following added:
 
 ```groovy
 allprojects {

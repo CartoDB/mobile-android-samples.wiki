@@ -1,5 +1,6 @@
 ## Preliminary guides
-* [Getting started](getting-started)
+* [Getting started](Mobile-SDK-Get-Started)
+* [Upgrading from Nutiteq 3.x](Upgrading-from-Nutiteq)
 
 ## Additional materials
 

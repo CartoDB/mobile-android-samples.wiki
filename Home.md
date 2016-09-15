@@ -1,1 +1,12 @@
-[Getting started](getting-started)
+## Preliminary guides
+* [Getting started](getting-started)
+
+## Additional materials
+
+Mobile SDK API Reference for Android: see _javadoc_ folder inside SDK .zip folder or on-line here: http://cartodb.github.io/mobile-android-samples/
+
+We have sample apps for all major mobile platforms:
+
+* Android: https://github.com/CartoDB/mobile-android-samples 
+* iOS: https://github.com/CartoDB/mobile-ios-samples 
+* .NET for Xamarin (Android, iOS) and Windows Phone 10: https://github.com/CartoDB/mobile-dotnet-samples 

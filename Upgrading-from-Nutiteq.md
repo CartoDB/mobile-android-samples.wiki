@@ -2,6 +2,7 @@
 
 CARTO Mobile SDK is made on top of well-known and proven Nutiteq Maps SDK product (https://developer.nutiteq.com), which is used by hundreds of app developers and millions of end-users over about 10 years of history. Therefore the CARTO Mobile SDK version number starts with 4.0. If your app already uses Nutiteq SDK, then in the most part the upgrade from Nutiteq SDK 3.x to CARTO Mobile SDK 4.0 is straightforward:
 
+## Simple changes
 
 * The **name of the library** is now _carto-mobile-sdk.jar/.aar_, while the name of the native component of the library is _libcarto_mobile_sdk.so_. This can be imported with Gradle/Maven config: `com.carto:carto-mobile-sdk:snapshot@aar`
 
@@ -13,13 +14,13 @@ CARTO Mobile SDK is made on top of well-known and proven Nutiteq Maps SDK produc
 * _LineStyleBuilder.setLineJointType_ is renamed to _LineStyleBuilder.setLineJoinType_, and the corresponding enums are also renamed.
 * _UTFGridRasterTileLayer_ is removed from the SDK, UTF grid functionality is integrated into base _TileLayer_ class.
 
-Non-trivial changes:
+## Non-trivial changes
 
-* _com.nutiteq.ui.MapEventListener_ functionality is split between 2 classes: _com.carto.ui.MapEventListener_ and _com.carto.layers.VectorElementEventListener_. The instance of _VectorElementEventListener_ must be attached to the _VectorLayer_ that should receive events about clicks on its vector elements, while the instance of _MapEventListener_ only receives general map-related events.
+* _com.nutiteq.ui.MapEventListener_ functionality is now split between 2 classes: _com.carto.ui.MapEventListener_ and _com.carto.layers.VectorElementEventListener_. The instance of _VectorElementEventListener_ must be attached to the _VectorLayer_ that should receive events about clicks on its vector elements, while the instance of _MapEventListener_ only receives general map-related events.
 
 * CARTO Mobile SDK uses **exceptions** where appropriate (and often Java checked exceptions), while Nutiteq SDK only logged in case of errors and did not notify the application about errors. For example, when instantiating _CartoPackageManager_, _IOExceptions_ may be thrown if SDK fails to create or open the specified package database folder.
 
-* **Vector element Metadata** can hold any structured type in CARTO Mobile SDK and is not limited to strings, as in Nutiteq SDK. _com.carto.core.Variant_ class is used to hold the meta data that can be read from JSON or serialized into JSON.
+* **Vector element Metadata** can now hold any structured type in CARTO Mobile SDK and is not limited to strings, as in Nutiteq SDK. _com.carto.core.Variant_ class must be now used to hold the metadata that can be read from JSON or serialized into JSON.
 
 * Creating _MBVectorTileDecoder_ requires few additional steps:
 
@@ -37,5 +38,5 @@ MBVectorStyleSet styleSet = new MBVectorStyleSet(styleBytes);
 VectorTileDecoder decoder = new MBVectorTileDecoder(styleSet);
 ```
 
-* There are lots additional of minor tweaks and cleanups, changes should be quite simple.
+* There are lots additional of minor tweaks and cleanups, changes should be quite simple. No features have been removed.
 

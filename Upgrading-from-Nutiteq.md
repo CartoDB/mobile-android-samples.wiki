@@ -1,9 +1,9 @@
 # Upgrading from Nutiteq Maps SDK 3.x 
 
+CARTO Mobile SDK is made on top of well-known and proven Nutiteq Maps SDK product (https://developer.nutiteq.com), which is used by hundreds of app developers and millions of end-users over about 10 years of history. Therefore the CARTO Mobile SDK version number starts with 4.0. If your app already uses Nutiteq SDK, then in the most part the upgrade from Nutiteq SDK 3.x to CARTO Mobile SDK 4.0 is straightforward:
 
-In most part the upgrade from Nutiteq SDK 3.x to CARTO Mobile SDK 4.0 is straightforward:
 
-* The name of the library is now _carto-mobile-sdk.jar/.aar_, while the name of the native component of the library is _libcarto_mobile_sdk.so_
+* The name of the library is now _carto-mobile-sdk.jar/.aar_, while the name of the native component of the library is _libcarto_mobile_sdk.so_. This can be imported with Gradle/Maven config: `com.carto:carto-mobile-sdk:snapshot@aar`
 
 * Classes _*com.nutiteq.*_ are renamed to corresponding _com.carto.*_ classes
 * Classes with _Nutiteq_ prefix are renamed to classes with _Carto_ prefix
@@ -39,54 +39,3 @@ VectorTileDecoder decoder = new MBVectorTileDecoder(styleSet);
 
 * There are lots additional of minor tweaks and cleanups in
 
-
-CARTO Mobile SDK is made on top of well-known and proven Nutiteq Maps SDK product (https://developer.nutiteq.com), which is used by hundreds of app developers and millions of end-users over about 10 years of history. Therefore the CARTO Mobile SDK version number starts with 4.0. If your app already uses Nutiteq SDK, then upgrading to CARTO SDK is quite simple, mostly only some name changes are needed.
-
-## Breaking changes
-### Android
-
-* **Gradle (Maven) SDK ID** is different 
-
-Nutiteq|CARTO
----|---
-com.nutiteq:nutiteq-sdk:3.3.1@aar|com.carto:carto-mobile-sdk:snapshot@aar
-
-* **Imports** are changed
-
-Nutiteq|CARTO
----|---
-import com.nutiteq.*;|import com.carto.*;
-
-### iOS
-
-* **CocoaPod** ID is different 
-
-Nutiteq|CARTO
----|---
-pod 'Nutiteq', '3.3.1'|coming soon
-
-* **Imports** are changed
-
-Nutiteq|CARTO
----|---
-#import &lt;Nuti/Nuti.h&gt;|#import &lt;CartoMobileSDK/CartoMobileSDK.h&gt;
-
-* **Class namespace** is NOT changed
-
-Nutiteq|CARTO
----|---
-NTMapView ...|NTMapView ...
-
-
-### Xamarin
-* NuGet ID is different 
-
-Nutiteq|CARTO
----|---
-https://www.nuget.org/packages/NutiteqMapsSDK/|https://www.nuget.org/packages/CartoMobileSDK.iOS and https://www.nuget.org/packages/CartoMobileSDK.Android
-
-* **Imports** are changed
-
-Nutiteq|CARTO
----|---
-using Nutiteq.*;|using Carto.*;

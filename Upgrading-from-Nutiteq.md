@@ -16,7 +16,52 @@ CARTO Mobile SDK is made on top of well-known and proven Nutiteq Maps SDK produc
 
 ## Non-trivial changes
 
-* _com.nutiteq.ui.MapEventListener_ functionality is now split between 2 classes: _com.carto.ui.MapEventListener_ and _com.carto.layers.VectorElementEventListener_. The instance of _VectorElementEventListener_ must be attached to the _VectorLayer_ that should receive events about clicks on its vector elements, while the instance of _MapEventListener_ only receives general map-related events.
+* _com.nutiteq.ui.MapEventListener_ functionality is now split between 2 classes: _com.carto.ui.MapEventListener_ and _com.carto.layers.VectorElementEventListener_. The instance of _VectorElementEventListener_ must be attached to the _VectorLayer_ that should receive events about clicks on its vector elements, while the instance of _MapEventListener_ only receives general map-related events. The following custom listener in Nutiteq SDK
+
+```
+public class MyMapEventListener extends MapEventListener {
+  @Override
+  public void onMapMoved() {
+    ...
+  }
+
+  @Override
+  public void onMapClicked(MapClickInfo mapClickInfo) {
+    ...
+  }
+
+  @Override
+  public void onVectorElementClicked(VectorElementsClickInfo vectorElementsClickInfo) {
+    ...
+  }
+}
+```
+
+should be split into 2 classes in CARTO Mobile SDK:
+
+```
+public class MyMapEventListener extends MapEventListener {
+  @Override
+  public void onMapMoved() {
+    ...
+  }
+
+  @Override
+  public void onMapClicked(MapClickInfo mapClickInfo) {
+    ...
+  }
+}
+```
+
+```
+public class MyVectorElementEventListener extends VectorElementEventListener {
+  @Override
+  public boolean onVectorElementClicked(VectorElemensClickInfo vectorElementClickInfo) {
+    ...
+    return true; // NOTE the return value; if true, then the click is handled, otherwise passed to the next element.
+  }
+}
+```
 
 * CARTO Mobile SDK uses **exceptions** where appropriate (and often Java checked exceptions), while Nutiteq SDK only logged in case of errors and did not notify the application about errors. For example, when instantiating _CartoPackageManager_, _IOExceptions_ may be thrown if SDK fails to create or open the specified package database folder.
 

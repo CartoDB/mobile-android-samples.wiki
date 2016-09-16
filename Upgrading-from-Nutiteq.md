@@ -6,10 +6,10 @@ CARTO Mobile SDK is made on top of well-known and proven Nutiteq Maps SDK produc
 
 * The **name of the library** is now _carto-mobile-sdk.jar/.aar_, while the name of the native component of the library is _libcarto_mobile_sdk.so_. This can be imported with Gradle/Maven config: `com.carto:carto-mobile-sdk:snapshot@aar`
 
-* Classes _*com.nutiteq.*_ are renamed to corresponding _com.carto.*_ classes
-* Classes with _Nutiteq_ prefix are renamed to classes with _Carto_ prefix
-* _com.nutiteq.wrappedcommons.*_ classes are moved to other modules. For example, _com.nutiteq.wrappedcommons.MapPosVector_ is now _com.carto.core.MapPosVector_ (in the same package as _com.carto.MapPos_)
-* _com.nutiteq.wrappedcommons.UnsignedCharVector_ is replaced with _com.carto.core.BinaryData_, which provides better interop support with Java byte arrays
+* Classes _*com.nutiteq.*_ are renamed to corresponding _com.carto.*_ classes.
+* Classes with _Nutiteq_ prefix are renamed to classes with _Carto_ prefix.
+* _com.nutiteq.wrappedcommons.*_ classes are moved to other modules. For example, _com.nutiteq.wrappedcommons.MapPosVector_ is now _com.carto.core.MapPosVector_ (in the same package as _com.carto.MapPos_).
+* _com.nutiteq.wrappedcommons.UnsignedCharVector_ is replaced with _com.carto.core.BinaryData_, which provides better interop support with Java byte arrays.
 * When creating **bitmaps**, Nutiteq SDK required hard to explain 'power-of-two' flag. This flag is removed from CARTO Mobile SDK and the APIs are simpler.
 * _LineStyleBuilder.setLineJointType_ is renamed to _LineStyleBuilder.setLineJoinType_, and the corresponding enums are also renamed.
 * _UTFGridRasterTileLayer_ is removed from the SDK, UTF grid functionality is integrated into base _TileLayer_ class.

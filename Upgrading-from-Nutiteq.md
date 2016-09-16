@@ -65,6 +65,17 @@ public class MyVectorElementEventListener extends VectorElementEventListener {
 
 * CARTO Mobile SDK uses **exceptions** where appropriate (and often Java checked exceptions), while Nutiteq SDK only logged in case of errors and did not notify the application about errors. For example, when instantiating _CartoPackageManager_, _IOExceptions_ may be thrown if SDK fails to create or open the specified package database folder.
 
+* Screenshot capture method _captureRendering_ has moved from _MapView_ class to _MapRenderer_ class. The following snippet can be used in CARTO Mobile SDK:
+
+```
+mapView.getMapRenderer().captureRendering(new RendererCaptureListener() {
+  @Override
+  public void onMapRendered(Bitmap bitmap) {
+    ...
+  }
+});
+```
+
 * **Vector element Metadata** can now hold any structured type in CARTO Mobile SDK and is not limited to strings, as in Nutiteq SDK. _com.carto.core.Variant_ class must be now used to hold the metadata that can be read from JSON or serialized into JSON. To convert string-based metadata to _Variant_: `Variant v = new Variant("string metadata")`. To read string from _Variant_: `String str = v.getString()`.
 
 * Creating _MBVectorTileDecoder_ requires few additional steps:

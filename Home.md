@@ -1,8 +1,8 @@
 ## Preliminary guides
 
-This is getting started guidelines for CARTO Mobile SDK 4.0 pre-beta version. More docs and samples are coming soon.
+This is getting started guidelines for CARTO Mobile SDK 4.0 beta version. 
 
-* [Getting started](Mobile-SDK-Get-Started)
+* Official docs: https://carto.com/docs/carto-engine/mobile-sdk/
 * [Upgrading from Nutiteq 3.x](Upgrading-from-Nutiteq)
 
 ## Additional materials

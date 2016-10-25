@@ -3,7 +3,7 @@
 This is getting started guidelines for CARTO Mobile SDK 4.0 beta version. 
 
 * Official docs: https://carto.com/docs/carto-engine/mobile-sdk/
-* [Upgrading from Nutiteq 3.x](Upgrading-from-Nutiteq)
+* [Upgrading from Nutiteq 3.x](https://github.com/CartoDB/mobile-sdk/wiki/Upgrading-from-Nutiteq)
 
 ## Additional materials
 
